@@ -24,3 +24,4 @@ class SecondActivity : AppCompatActivity() {
         Log.info("onStop")
     }
 }
+
